@@ -1,0 +1,7 @@
+<ul>
+  <li><b>Couldn't open file.</b> TextEdit couldn't read it: you may not be allowed to, or it isn't text. A folder opens only if it is an <code>.rtfd</code> document.</li>
+  <li><b>Couldn't save document.</b> You may not be allowed to write in that folder, or the disk is full. TextEdit asks again for a name and place.</li>
+  <li><b>Document can no longer be saved using its original encoding.</b> You typed characters that the file's encoding can't hold. Choose another encoding in the Save panel; UTF-8 holds them all.</li>
+  <li><b>Unable to open attachment.</b> Save the document first, then double-click the attachment again.</li>
+  <li><b>Couldn't revert to saved version.</b> The saved file has been moved, deleted or can't be read.</li>
+</ul>

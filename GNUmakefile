@@ -19,7 +19,8 @@ TextEdit_RESOURCE_FILES= \
 	ApplicationScripting.xlp \
 	rtf.tiff \
 	rtfd.tiff \
-	text.tiff
+	text.tiff \
+	Resources/TextEdit.help
 
 TextEdit_LOCALIZED_RESOURCE_FILES= \
 	Document.gorm \

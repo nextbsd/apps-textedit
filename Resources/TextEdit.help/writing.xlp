@@ -1,0 +1,28 @@
+<p>TextEdit writes and edits text: rich text, with fonts, colours, pictures and links, or plain text, such as notes, lists and settings files. When TextEdit opens on its own, it opens a new, untitled document.</p>
+<aside>
+  <h2>From the keyboard</h2>
+  <table>
+    <tr><td><kbd>⌘N</kbd></td><td>New document</td></tr>
+    <tr><td><kbd>⌘O</kbd></td><td>Open</td></tr>
+    <tr><td><kbd>⌘S</kbd> <kbd>⇧⌘S</kbd></td><td>Save, Save As</td></tr>
+    <tr><td><kbd>⌘Z</kbd> <kbd>⇧⌘Z</kbd></td><td>Undo, Redo</td></tr>
+    <tr><td><kbd>⌘X</kbd> <kbd>⌘C</kbd> <kbd>⌘V</kbd></td><td>Cut, Copy, Paste</td></tr>
+    <tr><td><kbd>⌘A</kbd></td><td>Select All</td></tr>
+    <tr><td><kbd>⌘F</kbd></td><td>Find</td></tr>
+    <tr><td><kbd>⌘T</kbd></td><td>Fonts</td></tr>
+    <tr><td><kbd>⌘B</kbd> <kbd>⌘I</kbd> <kbd>⌘U</kbd></td><td>Bold, Italic, Underline</td></tr>
+    <tr><td><kbd>⇧⌘R</kbd></td><td>Make Rich Text or Plain Text</td></tr>
+    <tr><td><kbd>⌘P</kbd></td><td>Print</td></tr>
+    <tr><td><kbd>⌘W</kbd></td><td>Close the window</td></tr>
+  </table>
+  <tip>Menu shortcuts use the Command key. On a PC keyboard that is the Start (Windows) key.</tip>
+  <related>
+    <ref id="opening-and-saving">Opening, saving and printing</ref>
+    <ref id="formatting">Fonts, styles and formatting</ref>
+  </related>
+</aside>
+<img src="textedit-window.png" width="560"/>
+<p>Whether new documents start as rich text or plain text is set in <ref id="preferences">Preferences</ref>. <b>Format › Make Plain Text</b> turns a document into plain text, after asking, since its fonts, colours and pictures are lost; <b>Make Rich Text</b> turns plain text into rich text.</p>
+<p>In rich text, <b>Format › Text › Show Ruler</b> shows the ruler, for margins, tabs and alignment.</p>
+<p><b>Format › Wrap to Page</b> shows the document as the pages it will print on, with a zoom menu beside the scroller at the bottom. <b>Wrap to Window</b> goes back to text as wide as the window.</p>
+<p><b>Edit › Undo</b> and <b>Redo</b> take back and redo your changes, one at a time.</p>
