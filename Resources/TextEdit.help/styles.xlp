@@ -1,0 +1,9 @@
+<p>A style is a set of fonts, sizes and colours with a name. TextEdit starts with three: <b>Body</b>, <b>Header</b> and <b>Footer</b>, with nothing set in them yet. They are listed in <b>Format › Styles</b>, and the first ten have the shortcuts <kbd>⌘0</kbd> to <kbd>⌘9</kbd>.</p>
+<p><b>Format › Styles › Styles Panel…</b> lists them, each drawn in its own look:</p>
+<ul>
+  <li><b>Set</b> gives the chosen style the look of the selected text.</li>
+  <li><b>Apply</b> gives the selected text the chosen style, or, with nothing selected, what you type next.</li>
+  <li><b>Clear</b> takes all formatting off the selected text.</li>
+  <li><b>Add</b> adds a style named “New Style”; double-click a name to change it. <b>Remove</b> deletes the chosen style.</li>
+</ul>
+<p>Styles are kept for you, not in the document: they are there in every document you open.</p>

@@ -1,0 +1,9 @@
+<p><b>Info › Preferences…</b> sets how new documents start and how files are saved.</p>
+<ul>
+  <li><b>New Document Format</b>: <b>Rich text</b> (at first) or <b>Plain text</b>.</li>
+  <li><b>Fonts</b>: the font for rich text and the one for plain text. Click <b>Set…</b> and choose one in the Fonts panel.</li>
+  <li><b>Window Size</b>: how wide new windows are in characters and how tall in lines; 80 by 30 at first.</li>
+  <li><b>Plain Text Encoding</b>: the encoding plain text is read and saved in when nothing else says. <b>Append BOM</b> starts UTF-8 files with a byte-order mark.</li>
+  <li><b>Save Options</b>: with <b>Don't delete backup file</b>, saving keeps the last saved version beside the file, with <code>~</code> after its name. With <b>Delete backup file</b> (at first), saving removes such a file. <b>Save files writable</b> makes a file you save writable by you, even if it was read-only.</li>
+</ul>
+<p>Click <b>Set Default</b> to keep your changes. <b>Revert</b> puts back what was there before you changed it.</p>

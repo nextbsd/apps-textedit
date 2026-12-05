@@ -1,0 +1,11 @@
+<p>TextEdit opens plain text files (<code>.txt</code>, <code>.text</code>, <code>.md</code>, <code>.markdown</code>, <code>.log</code>, <code>.csv</code>, <code>.tsv</code>, <code>.conf</code>, <code>.cfg</code>, <code>.ini</code>), rich text (<code>.rtf</code>) and rich text with pictures and other files in it (<code>.rtfd</code>). Double-click one in File Viewer, or choose <b>Document › Open…</b>. <b>Open Recent</b> lists what you opened lately.</p>
+<p>For plain text, the Open panel has a <b>Plain Text Encoding</b> menu. Leave it as it is and TextEdit tells UTF-8 and Unicode files by their first bytes, and reads others in the encoding set in Preferences.</p>
+<h2>Saving</h2>
+<ul>
+  <li><b>Save</b> (<kbd>⌘S</kbd>) saves the document; the first time, it asks for a name and a place. <b>Save As…</b> (<kbd>⇧⌘S</kbd>) saves it under another name. <b>Save All</b> saves every document with changes.</li>
+  <li>Rich text is saved as <code>.rtf</code>, or as <code>.rtfd</code> when it has pictures or files in it. Plain text is saved with the encoding you choose in the Save panel.</li>
+  <li><b>Revert To Saved</b> throws away your changes, after asking, and goes back to the saved file. <b>Reread</b> reads the file again from the disk, when it has no unsaved changes.</li>
+  <li>Closing a window or quitting with unsaved changes asks whether to save them first.</li>
+</ul>
+<h2>Printing</h2>
+<p><b>Page Layout…</b> (<kbd>⇧⌘P</kbd>) sets the paper size and orientation. <b>Print…</b> (<kbd>⌘P</kbd>) prints the document.</p>

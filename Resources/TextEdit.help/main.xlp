@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- TextEdit Help: the book Help shows for TextEdit. The format is XLP;
+     see nextbsd/apps-help's README. -->
+<document>
+<header>
+  <title>TextEdit Help</title>
+</header>
+
+<chapter id="writing" name="Writing in TextEdit" src="writing.xlp" keywords="new document window rich plain text ruler wrap page zoom undo"/>
+<chapter id="opening-and-saving" name="Opening, saving and printing" src="files.xlp" keywords="open save revert rtf rtfd txt encoding utf-8 print page layout recent"/>
+<chapter id="formatting" name="Fonts, styles and formatting" src="formatting.xlp" keywords="font bold italic underline colour color size align styles link attachment picture">
+  <section id="styles" name="Styles" src="styles.xlp" keywords="styles body header footer"/>
+</chapter>
+<chapter id="finding" name="Finding text and spelling" src="finding.xlp" keywords="find replace search spelling"/>
+<chapter id="preferences" name="Preferences" src="preferences.xlp" keywords="preferences default font window size encoding backup"/>
+<chapter id="trouble" name="If something doesn't work" src="trouble.xlp" keywords="error couldn't save open encoding attachment"/>
+</document>

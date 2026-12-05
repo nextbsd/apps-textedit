@@ -1,0 +1,23 @@
+<p>In a rich text document, the <b>Format</b> menu changes the text you select, or what you type next.</p>
+<aside>
+  <h2>From the keyboard</h2>
+  <table>
+    <tr><td><kbd>⌘T</kbd></td><td>Fonts panel</td></tr>
+    <tr><td><kbd>⇧⌘C</kbd></td><td>Colours panel</td></tr>
+    <tr><td><kbd>⌘=</kbd> <kbd>⌘-</kbd></td><td>Larger, Smaller</td></tr>
+    <tr><td><kbd>⌘{</kbd> <kbd>⌘|</kbd> <kbd>⌘}</kbd></td><td>Align left, centre, right</td></tr>
+    <tr><td><kbd>⌘K</kbd></td><td>Add a link</td></tr>
+    <tr><td><kbd>⌘0</kbd> to <kbd>⌘9</kbd></td><td>The first ten styles</td></tr>
+  </table>
+  <related>
+    <ref id="styles">Styles</ref>
+  </related>
+</aside>
+<ul>
+  <li><b>Format › Font</b>: the Fonts panel, <b>Bold</b>, <b>Italic</b>, <b>Underline</b>, <b>Larger</b> and <b>Smaller</b>, <b>Colors…</b>, and <b>Kern</b>, <b>Ligature</b> and <b>Baseline</b> (superscript, subscript, raise and lower). <b>Copy Font</b> and <b>Paste Font</b> give one piece of text another's look.</li>
+  <li><b>Format › Text</b>: align left, centre or right, the ruler, and <b>Copy Ruler</b> and <b>Paste Ruler</b> for a paragraph's margins and tabs.</li>
+  <li><b>Allow Hyphenation</b> lets TextEdit split long words at the ends of lines.</li>
+</ul>
+<h2>Links and attachments</h2>
+<p><b>Edit › Add Link…</b> (<kbd>⌘K</kbd>) makes the selected text a link: type the address and click <b>Set</b>, or click <b>Remove</b> to make it plain text again.</p>
+<p><b>Edit › Attach Files…</b> puts files or folders into the document where the cursor is. A plain text document becomes rich text. You can also drag files into a rich text document. Save it as <code>.rtfd</code> to keep them; double-click one in a saved document to open it.</p>

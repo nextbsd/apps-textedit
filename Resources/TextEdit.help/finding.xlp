@@ -1,0 +1,20 @@
+<p><b>Edit › Find › Find Panel…</b> (<kbd>⌘F</kbd>) looks for text in the document and can replace it.</p>
+<aside>
+  <h2>From the keyboard</h2>
+  <table>
+    <tr><td><kbd>⌘F</kbd></td><td>Find panel</td></tr>
+    <tr><td><kbd>⌘G</kbd></td><td>Find Next</td></tr>
+    <tr><td><kbd>⌘D</kbd></td><td>Find Previous</td></tr>
+    <tr><td><kbd>⌘E</kbd></td><td>Look for the selected text</td></tr>
+    <tr><td><kbd>⌘J</kbd></td><td>Scroll to the selection</td></tr>
+    <tr><td><kbd>⌘:</kbd></td><td>Spelling panel</td></tr>
+    <tr><td><kbd>⌘;</kbd></td><td>Check Spelling</td></tr>
+  </table>
+</aside>
+<ul>
+  <li><b>Find Next</b> and <b>Find Previous</b> go to the next or the last place the text is, without the panel.</li>
+  <li><b>Enter Selection</b> puts the selected text in the panel's search field, ready for Find Next.</li>
+  <li><b>Jump To Selection</b> scrolls back to the selected text.</li>
+</ul>
+<h2>Spelling</h2>
+<p><b>Edit › Check Spelling</b> (<kbd>⌘;</kbd>) selects the next word it doesn't know. <b>Edit › Spelling…</b> (<kbd>⌘:</kbd>) opens the Spelling panel, with suggestions to choose from.</p>
