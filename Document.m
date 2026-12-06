@@ -57,7 +57,7 @@ static NSWindow* _lastMainWindow;
   NSTextView *textView = [self firstTextView];
   [textView setUsesFontPanel:YES];
   [self _enableUndoOnTextView:textView];
-  [self setRichText:![[Preferences objectForKey:RichText] boolValue]];
+  [self setRichText:[[Preferences objectForKey:RichText] boolValue]];
   [self setHyphenationFactor:0.0];
 }
 
